@@ -1,0 +1,20 @@
+name: sync-major-tag
+description: Sync a major version tag (e.g. v1) to a release tag.
+inputs:
+  github-token:
+    description: GitHub access token.
+    required: false
+    default: ${{ github.token }}
+  tag:
+    description: Release tag name (e.g. v1.2.3). Defaults to github.ref_name.
+    required: false
+    default: ${{ github.ref_name }}
+outputs:
+  major-tag:
+    description: Synced major version tag name (e.g. v1).
+runs:
+  using: node24
+  main: src/index.ts
+branding:
+  color: blue
+  icon: tag
