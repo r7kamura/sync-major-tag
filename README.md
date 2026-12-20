@@ -55,8 +55,13 @@ jobs:
 
 ## Inputs
 
-- `github-token`: Optional. GitHub access token with `contents: write` permission. Defaults to `github.token`.
-- `tag`: Optional. Release tag name in the form `MAJOR.MINOR.PATCH`, with or without a `v` prefix (e.g. `v1.2.3`). Defaults to `github.ref_name`.
+- `github-token`
+  - GitHub access token with `contents: write` permission.
+  - Default: `github.token`
+- `tag`
+  - Release tag name in the form `MAJOR.MINOR.PATCH`, with or without a `v` prefix.
+  - Default: `github.ref_name`
+  - Example: `v1.2.3`
 
 The major tag is the part before the first dot (`v1.2.3` becomes `v1`, `1.2.3` becomes `1`, `v0.1.0` becomes `v0`). The action fails if the tag is empty or has any other form, including prereleases such as `v1.2.3-rc.1`.
 
