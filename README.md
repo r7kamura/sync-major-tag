@@ -67,4 +67,6 @@ The major tag is the part before the first dot (`v1.2.3` becomes `v1`, `1.2.3` b
 
 ## Outputs
 
-- `major-tag`: The synced major version tag name (e.g. `v1`).
+- `major-tag`
+  - The synced major version tag name.
+  - Example: `v1`
